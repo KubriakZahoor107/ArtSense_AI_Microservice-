@@ -1,0 +1,20 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# IDE/cache
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# Model file
+*.h5
+# Папки з даними та кешем
+12 стилей повних/
+.ipynb_checkpoints/
+
+# Графіки та результати
+training_results.png
